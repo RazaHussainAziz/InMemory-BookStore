@@ -17,7 +17,7 @@ A simple in-memory REST API for managing a book collection, built with Go's stan
 ## Running locally
 
 ```bash
-go run main.go
+go run .
 ```
 
 The server starts on port `3000`.
